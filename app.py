@@ -1,1 +1,1 @@
-"Hello I am GitHub Action user".
+print("Hello I am GitHub Action user")
